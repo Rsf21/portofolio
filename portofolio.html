@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Reza Septa Fauziansyah — Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <filter id="crayon" x="-10%" y="-40%" width="120%" height="180%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.04 0.9" numOctaves="3" seed="3" result="rough"/>
+            <feDisplacementMap in="SourceGraphic" in2="rough" scale="7" result="shape"/>
+            <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="8" result="grain"/>
+            <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.8 1.6" result="grainAlpha"/>
+            <feComposite in="shape" in2="grainAlpha" operator="in"/>
+        </filter>
+    </svg>
+
+    <aside class="bot" id="bot">
+        <div class="bot-panel" id="botPanel">
+            <div class="bot-head">
+                <span class="led"></span>
+                <span class="led"></span>
+                <span class="led"></span>
+                <b>REZA-BOT</b>
+                <small>v1.0</small>
+            </div>
+            <div class="bot-status"><span class="dot"></span>SYSTEM ONLINE</div>
+            <nav id="menu">
+                <a href="#about"><i>01</i><span>About</span></a>
+                <a href="#projects"><i>02</i><span>Projects</span></a>
+                <a href="#experience"><i>03</i><span>Experience</span></a>
+                <a href="#education"><i>04</i><span>Education</span></a>
+            </nav>
+            <button id="theme" type="button" aria-label="Toggle dark mode">
+                <span class="tl">MODE</span>
+                <span class="sw"><span class="knob"></span></span>
+                <span class="tv" id="themeLab">DARK</span>
+            </button>
+            <div class="vent"><s></s><s></s><s></s><s></s></div>
+        </div>
+
+        <button class="bot-toggle" id="botToggle" type="button" aria-expanded="true" aria-controls="botPanel" aria-label="Toggle navigation">
+            <svg viewBox="0 0 44 50" width="34" height="38" aria-hidden="true">
+                <line class="stroke" x1="22" y1="3" x2="22" y2="10" stroke-width="2" stroke-linecap="round"/>
+                <circle class="tip" cx="22" cy="3.5" r="3"/>
+                <rect class="stroke ear" x="2" y="20" width="4" height="10" rx="1.5" stroke-width="2"/>
+                <rect class="stroke ear" x="38" y="20" width="4" height="10" rx="1.5" stroke-width="2"/>
+                <rect class="stroke headbox" x="7" y="10" width="30" height="28" rx="8" stroke-width="2"/>
+                <rect class="eye" x="13" y="19" width="6" height="8" rx="2"/>
+                <rect class="eye" x="25" y="19" width="6" height="8" rx="2"/>
+                <path class="stroke" d="M15 32.5h14M15 32.5v0M19 31v3M22 31v3M25 31v3" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+                <rect class="stroke headbox" x="17" y="38" width="10" height="5" rx="1.5" stroke-width="2"/>
+            </svg>
+            <span class="arrow"></span>
+        </button>
+    </aside>
+
+    <main class="main">
+        <div class="page">
+
+            <div class="hero" id="about">
+                <div class="hero-text">
+                    <h1>Reza <mark class="hl">Septa Fauziansyah</mark></h1>
+
+                    <p>Hey, I'm Reza! An Information Systems student who loves exploring the world of Software Engineering, especially Backend Development.</p>
+
+                    <p>I'm into building APIs, working with databases, and figuring out how things work behind the scenes. Still learning, still building, and always looking for ways to get better.</p>
+
+                    <div class="cta">
+                        <a class="btn" href="#projects">View projects</a>
+                        <a class="btn ghost" href="#contact">Get in touch</a>
+                    </div>
+                </div>
+
+                <div class="photos-wrap">
+                    <div class="photos" id="photos" tabindex="0" aria-label="Photos of Reza. Swipe, click, or use arrow keys to switch.">
+                        <figure class="ph">
+                            <span>Add photo<br>images/foto1.jpg</span>
+                            <img src="images/foto1.jpg" alt="Reza, photo 1" draggable="false" onerror="this.remove()">
+                        </figure>
+                        <figure class="ph">
+                            <span>Add photo<br>images/foto2.jpg</span>
+                            <img src="images/foto2.jpg" alt="Reza, photo 2" draggable="false" onerror="this.remove()">
+                        </figure>
+                    </div>
+                    <p class="hint">Swipe or click</p>
+
+                    <div class="clip">
+                        <span>Add video<br>videos/intro.mp4</span>
+                       <video autoplay muted loop playsinline preload="auto" poster="images/video-poster.jpg">
+    <source src="images/intro.mp4" type="video/mp4" onerror="this.parentNode.remove()">
+</video>
+                    </div>
+                </div>
+            </div>
+
+            <section id="projects">
+                <h2 class="label">Projects</h2>
+                <div class="cards">
+
+                    <article class="card">
+                        <div class="shot">
+                            Add screenshot<br>images/hi-story.jpg
+                            <img src="images/hi-story.jpg" alt="Hi-Story screenshot" onerror="this.remove()">
+                        </div>
+                        <div class="body">
+                            <h3>Hi-Story</h3>
+                            <p>A history archive website that anyone can open and browse.</p>
+                            <a class="visit" href="https://hi-story.my.id" target="_blank" rel="noopener">hi-story.my.id ↗</a>
+                            <div class="marquee" data-tech="bootstrap,rest,js,node,express,mysql" aria-label="Bootstrap, REST API, JavaScript, Node.js, Express.js, MySQL"></div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="shot">
+                            Add screenshot<br>images/yomart-pos.png
+                            <img src="images/yomart-pos.png" alt="Yomart Mobile POS screenshot" onerror="this.remove()">
+                        </div>
+                        <div class="body">
+                            <h3>Yomart Mobile POS</h3>
+                            <p>A web-based point-of-sale app for stores, designed to be comfortable to use on a phone.</p>
+                            <a class="visit" href="https://ym-mobile-pos.vercel.app/login" target="_blank" rel="noopener">ym-mobile-pos.vercel.app ↗</a>
+                            <div class="marquee" data-tech="node,express,ts,ejs,supabase,rest,bootstrap" aria-label="Node.js, Express.js, TypeScript, EJS, Supabase, REST API, Bootstrap"></div>
+                        </div>
+                    </article>
+
+                    
+            <section id="stack">
+                
+                <div>
+                    <h3 class="label">Tech stack</h3>
+                    <div class="tiles" id="stackTiles"></div>
+                    <div class="info" id="stackInfo" aria-live="polite"></div>
+
+                    <h3 class="label">Tools</h3>
+                    <div class="tiles" id="toolTiles"></div>
+                    <div class="info" id="toolInfo" aria-live="polite"></div>
+                </div>
+            </section>
+
+                </div>
+            </section>
+
+            <section id="experience">
+                <h2 class="label">Experience</h2>
+                <ul class="exp">
+                    <li>
+                        <span class="logo">
+                            SF
+                            <img src="images/smartfren.jpg" alt="Smartfren logo" onerror="this.remove()">
+                        </span>
+                        <div>
+                            <b>Smartfren</b>
+                            <span class="meta">June 2021 – October 2021</span>
+                            Sales Promotion Boy
+                        </div>
+                    </li>
+                    <li>
+                        <span class="logo">
+                            AM
+                            <img src="images/Alfamidi.webp" alt="Alfamidi logo" onerror="this.remove()">
+                        </span>
+                        <div>
+                            <b>Alfamidi</b>
+                            <span class="meta">November 2021 – June 2022</span>
+                            Crew Store
+                        </div>
+                    </li>
+                    <li>
+                        <span class="logo">
+                            HB
+                            <img src="images/hokben.png" alt="Hokben logo" onerror="this.remove()">
+                        </span>
+                        <div>
+                            <b>Hokben</b>
+                            <span class="meta">March 2024 – February 2025</span>
+                            Cook
+                        </div>
+                    </li>
+                    <li>
+                        <span class="logo">
+                            YM
+                            <img src="images/yomart.jpg" alt="Yomart logo" onerror="this.remove()">
+                        </span>
+                        <div>
+                            <b>Yomart</b>
+                            <span class="meta">February 2025 – current</span>
+                            Crew Store
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="education">
+                <h2 class="label">Education</h2>
+                <ul class="exp">
+                    <li>
+                        <span class="logo">
+                            <img src="images/ut.webp" alt="Universitas Terbuka logo" onerror="this.remove()">
+                        </span>
+                        <div>
+                            <b>Universitas Terbuka</b>
+                            <span class="meta">Information Systems, 2026 – current</span>
+                        </div>
+                    </li>
+                     <li>
+                        <span class="logo">
+                            <img src="images/pj.png" alt="Universitas Terbuka logo" onerror="this.remove()">
+                        </span>
+                        <div>
+                            <b>SMK Teknologi Plus Padjadjaran Sukabumi</b>
+                            <span class="meta">2018 – 2021</span>
+                            <span>Computer & Network Engineering</span>
+                        </div>
+                    </li>
+                     <li>
+                        <span class="logo">
+                            <img src="images/barzes.png" alt="Universitas Terbuka logo" onerror="this.remove()">
+                        </span>
+                        <div>
+                            <b>SMPN 10 Kota Sukabumi</b>
+                            <span class="meta">2015 - 2018</span>
+                        </div>
+                    </li>
+                     <li>
+                        <span class="logo">
+                            <img src="images/beti.png" alt="Universitas Terbuka logo" onerror="this.remove()">
+                        </span>
+                        <div>
+                            <b>SDN Benteng 3 Kota Sukabumi</b>
+                            <span class="meta">2009 - 2015</span>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <section id="contact">
+                <h2 class="label">Contact</h2>
+                <div class="links" id="links"></div>
+            </section>
+
+            <footer>
+                <span>© 2026 Reza Septa Fauziansyah</span>
+            </footer>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
